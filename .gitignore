@@ -1,0 +1,25 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node/Composer (keep lockfiles, ignore installs)
+node_modules/
+vendor/
+composer.phar
+
+# Builds/archives
+*.zip
+/dist/
+/build/
+/.tmp/
+/.cache/
+
+# WordPress cruft (if ever present)
+.svn/
+*.log
+
+# Local env
+.env
+.env.local

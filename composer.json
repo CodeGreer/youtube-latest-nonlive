@@ -1,0 +1,13 @@
+{
+  "name": "codegreer/youtube-latest-nonlive",
+  "description": "Embeds the most recent YouTube upload that is not live or upcoming.",
+  "type": "wordpress-plugin",
+  "require": {
+    "google/apiclient": "^2.18"
+  },
+  "autoload": {
+    "psr-4": {
+      "YTLNL\\": "inc/"
+    }
+  }
+}
